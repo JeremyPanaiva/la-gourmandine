@@ -1,0 +1,4 @@
+/* La Gourmandine : logo rond rose, plus petit sur téléphone pour garder le bouton visible */
+@media (max-width: 959px) {
+  .hero h1 img { width: 104px; filter: none; border-radius: 50%; }
+}
